@@ -3,23 +3,23 @@
   "platforms": {
     "darwin-aarch64": {
       "args": [],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVJQdlA1aklna2xBOElkTlhydC91S0l5QVRqOFlDWHJaY1VmZnFNRjhYa3J0THJHUnhoTU43U1NLYlpBKzh1WERRajYyZC8vVGhuRUZEK1RjM0o4ZkEvRVI1aUY5cGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU2MjkxCWZpbGU6QUxDT00tMS4yLjAtYmV0YS41LXVuaXZlcnNhbC5hcHAudGFyLmd6CkFrYktuVnpNZjJGamJvMHBpMWlmekZVMWcra3M3d0xWQW1WaVQyeXc1SkZOU0NuYjRUQm5vaW1FWXFFRUljd3ZLWFJNa1NsdWlZd2ZoeFB6bTVyREFBPT0K",
-      "url": "https://github.com/vrc-get/vrc-get/releases/download/gui-v1.2.0-beta.5/ALCOM-1.2.0-beta.5-universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVJQdlA1aklna3UxempoNjQ0ekJYT3N6dUU4VG55MTRZTEtuMVBZSlEzZmVncGpzNm0xTHJzM0ltem5kQjFiZEZVUkVCZEhIYS9pS3VTWTJsaXhzSWdnVVorUmptZVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg1NjEyCWZpbGU6QUxDT00tMS4yLjAtYmV0YS42LXVuaXZlcnNhbC5hcHAudGFyLmd6Ck5ieUZjU1FpSnNwMGdZYm9WeVA5ZUNUcmtibTdKcTczVU1oSHQzM3duc3lPajBNbUtKRHd5YitkbFU1dFlJNFhQTzd1VzJMajFwbEF1bUpzelFhQkNBPT0K",
+      "url": "https://github.com/vrc-get/vrc-get/releases/download/gui-v1.2.0-beta.6/ALCOM-1.2.0-beta.6-universal.app.tar.gz"
     },
     "darwin-x86_64": {
       "args": [],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVJQdlA1aklna3MvS091b2kzbUwvOGl3Sk95Ry81SGFFd1ZsVkZVUmxuYWtZMVhQT1F2dVJuNnBJcW94elNSSENIZkJ4ODNNb1lSeDJpV2lJbVBVV1IrSnU5dDN3NHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU2Mjg3CWZpbGU6QUxDT00tMS4yLjAtYmV0YS41LXVuaXZlcnNhbC5hcHAudGFyLmd6CmNwdTBrOXd4TFEvb2NmcWFVR2NBMFNjRFRaT2R1YmNocVA3UmtWTnlUMm1pVDdBR2tVV0JMOXJUVGZINkpkTnFibitDcjBMTGZqYkk3K2RoTzJxNkN3PT0K",
-      "url": "https://github.com/vrc-get/vrc-get/releases/download/gui-v1.2.0-beta.5/ALCOM-1.2.0-beta.5-universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVJQdlA1aklna2hvczhSSmEva2R6VTBkelZMdVcxbDl0a1VDVVhnVGZGdlh2NmpkK3FwQ2N6UW9DUzluSFE4ZUtJV0w1RUx2MUROT05McFZ6alM4dmFSSmpsVnpJSnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg1NjA4CWZpbGU6QUxDT00tMS4yLjAtYmV0YS42LXVuaXZlcnNhbC5hcHAudGFyLmd6CmdYb3JRNEpyNHp6RFM2SEhVcVJxSVIzZ3EvM2t4RG1zL2RpN200a1hGM2FmbmF1K09jOXk4Q0pORUNORHE1MFg1WDVhZ1RsVDZONEN1Q3BQankrdERRPT0K",
+      "url": "https://github.com/vrc-get/vrc-get/releases/download/gui-v1.2.0-beta.6/ALCOM-1.2.0-beta.6-universal.app.tar.gz"
     },
     "linux-aarch64": {
       "args": [],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVJQdlA1aklna3Rwb0Naa0hHVmRyS3J6c2E0b0dhWHRtakFyQmQ5SVNqUkZnSFM5OFZnTXBYYkszUmhsWWdXbjhGeVN0REdqbjBha0xKdXlaSi9tQjVGcXU5ejBWRlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU2MzAwCWZpbGU6YWxjb20tMS4yLjAtYmV0YS41LWFhcmNoNjQuQXBwSW1hZ2UudGFyLmd6CmlqalRzMVJkMzFzVkV5bDIrcHNIMnBYRTViYlRpMmIyaHl5d3Y2c2VyTHFlMHozS2RLQWc3YUYvNSt0SitVZkEzK1BmQVc3d0JLZ3M3eUo3RWU2YURRPT0K",
-      "url": "https://github.com/vrc-get/vrc-get/releases/download/gui-v1.2.0-beta.5/alcom-1.2.0-beta.5-aarch64.AppImage.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVJQdlA1aklna2tSQmx2SC85NkU1TXNiT1d1ZExBb3doRHpUU1NnVVMyQzNJWDFtZ0xxV1liRkdlOHNCY1BnYTNmZ3pUVk13dUYyc0c1L1BWVEdiWWNtV0JNbjROY2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg1NjIyCWZpbGU6YWxjb20tMS4yLjAtYmV0YS42LWFhcmNoNjQuQXBwSW1hZ2UudGFyLmd6ClRRNmQyL0EwR0hPclVYTEtOa0Z1Vkt4QWRjWDZmUnFrRzFJSmZuWnBRTW0zRXV2VWdmcTRLZzgrOUhLQm5wYzdZeUZadDZDelloVDF5RTRoblAwQkRRPT0K",
+      "url": "https://github.com/vrc-get/vrc-get/releases/download/gui-v1.2.0-beta.6/alcom-1.2.0-beta.6-aarch64.AppImage.tar.gz"
     },
     "linux-x86_64": {
       "args": [],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVJQdlA1aklna3Z2ZVN2UnBQZFlYQit1NFZ0UmhvQlpKZXN1ajlxRHlqd2J5WDhsbU9keVR0a1lyY29CL1dSQ256Y0RuSXZwZWh3T3JyYzhMV1hNR0xxbmROQ1hBdmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU2Mjk1CWZpbGU6YWxjb20tMS4yLjAtYmV0YS41LXg4Nl82NC5BcHBJbWFnZS50YXIuZ3oKaUJ3UEpXUDFFeWw5SUV2ci9PR0I0dU02alcycHYyaHI1NG01RFRQUSswbHdhVEVzNm1BaEFLVXcxeUNPN2lCN3cvNS9kcE5pM21qQytVdlJ0VnQrQ0E9PQo=",
-      "url": "https://github.com/vrc-get/vrc-get/releases/download/gui-v1.2.0-beta.5/alcom-1.2.0-beta.5-x86_64.AppImage.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVJQdlA1aklna241Q3dmS2FQVURDa1NralQwOXF2SzZ1dHpQVVVjUUNQeTQxelRCSFd2Ris3QWhvdnpVK3RWRVBGUmlhcWtKYWY4b1YyVGpFWlE2Qmg3eHVjaENzTUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg1NjE2CWZpbGU6YWxjb20tMS4yLjAtYmV0YS42LXg4Nl82NC5BcHBJbWFnZS50YXIuZ3oKbWtwd1JPYlAzWEtVUVpBYWF5SDdpUDIxMW5OY2FHZno1NU5UN0VjNnNndWlkaU1HSzdyMStsaXRjOW9TUGYrSlJWbHdUMXZMOGgyekpJOHNpUi9tQmc9PQo=",
+      "url": "https://github.com/vrc-get/vrc-get/releases/download/gui-v1.2.0-beta.6/alcom-1.2.0-beta.6-x86_64.AppImage.tar.gz"
     },
     "windows-aarch64": {
       "args": [
@@ -29,8 +29,8 @@
         "!peruser:/CURRENTUSER",
         "!machine:/ALLUSERS"
       ],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVJQdlA1aklna285VHIrWDFaS1FtQjdiSkM3UU1OR2lMS3NQZVpIVXhJNGdpMjRrUnZOZHZYck1NZjJwdFZaWjdwQmc4VTEvbzRDUTVHdm1IYmx0RWl6WUdLYys1REFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU2MzA5CWZpbGU6QUxDT00tMS4yLjAtYmV0YS41LXNldHVwLmV4ZQo1Q1FPRWl2NWt6Vmg5ZGdlK0VPYmIyMUZzTjd2ZjZIcFNkbzlweDZ1dUZyZm5YOUF1N01Db2tvSkRlay8wVEtKWHRzVnZHRHJyVnkvSHIvWnFGTnpBdz09Cg==",
-      "url": "https://github.com/vrc-get/vrc-get/releases/download/gui-v1.2.0-beta.5/ALCOM-1.2.0-beta.5-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVJQdlA1aklna29PL1QycWhsSlN2MVJpaC91WEluOVdnWGpFK3lFY2tpc1BTeDZwQ0Y3alV1RmpWY3dVQ1EvTDdmVEZoTzJZVmZuUlFkZVhvc3lseHRaZUxoZnZZeVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg1NjMxCWZpbGU6QUxDT00tMS4yLjAtYmV0YS42LXNldHVwLmV4ZQpOSko5QU9CSDdybmRGLzNWaVVxM29mMHp5R3lDRVRVUTB6R3pkbThSeVZIRHpPakhhNkZWTWhBNUQzcFlMWEJQQlMvU0hyVWdlOU1CVzkzYXc4VUtDdz09Cg==",
+      "url": "https://github.com/vrc-get/vrc-get/releases/download/gui-v1.2.0-beta.6/ALCOM-1.2.0-beta.6-setup.exe"
     },
     "windows-x86_64": {
       "args": [
@@ -40,10 +40,10 @@
         "!peruser:/CURRENTUSER",
         "!machine:/ALLUSERS"
       ],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVJQdlA1aklna3QzTms4MDFtNThtZnpoaW1NSFRpVldOalh4ZnVlWitrcFVrbVZJMHpHT3IwaGNwdVBmbGlEWm5icHBFODVQS3Z2SmtCcS94OVVYOTIvTTdLUWc1SHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU2MzA1CWZpbGU6QUxDT00tMS4yLjAtYmV0YS41LXNldHVwLmV4ZQptOUIxY3F0UHE4Nmc0ZXplMmhENUhqK05jQ2IrRWRyUXNMVTBSU2R6aDk2bVUvaEMrdlhNdHNZQ1JCY3p2TGk2RmhMaTQ5ZUp2UXVwSGkvaWhjM0lDZz09Cg==",
-      "url": "https://github.com/vrc-get/vrc-get/releases/download/gui-v1.2.0-beta.5/ALCOM-1.2.0-beta.5-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVJQdlA1aklna2tla1pFSHhjU2xscE1MWFZKSEZyYVpMZlFEbGZONXBldUtQSVlKSlZHQjQ5WGFZVUwvaFByQnNmbFBFUU0rM3FPd0pMU0VCVklhbUdzalRQbjFsRXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg1NjI3CWZpbGU6QUxDT00tMS4yLjAtYmV0YS42LXNldHVwLmV4ZQpNZDVFbmVNZVhVUjdSV0M3VzdkUVZUd3R5VkZ3TnJsVUt0MWNNQnpSSy9hU3R5N3RjN3Vyem0raDZQRHFrWTdRdUE1ZFkxeEZZVmlpRTNkYW5paldEdz09Cg==",
+      "url": "https://github.com/vrc-get/vrc-get/releases/download/gui-v1.2.0-beta.6/ALCOM-1.2.0-beta.6-setup.exe"
     }
   },
-  "pub_date": "2026-12-04T03:51:49Z",
-  "version": "1.2.0-beta.5"
+  "pub_date": "2026-12-09T03:07:11Z",
+  "version": "1.2.0-beta.6"
 }
